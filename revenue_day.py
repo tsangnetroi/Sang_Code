@@ -1,7 +1,6 @@
 import pandas as pd
 from openpyxl import load_workbook
 from openpyxl.styles import Font, Alignment, Border, Side
-from openpyxl.cell.cell import MergedCell
 #Dữ liệu thử nghiệm
 orders = [
     {"Product": "Sản phẩm A", "Price": 10000, "Slg": 20},
